@@ -8,5 +8,4 @@
  
 ## Issues
 ### Anemometer calibration
-
-The Arduino code says this.
+ See 
