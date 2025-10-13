@@ -2,7 +2,11 @@
 
 ## Current Version
 
-## Updates?
+## Updates, enhancements
 ### Sender status
  * Send data points like CPU temp, RSSI value - what else?
  
+## Issues
+### Anemometer calibration
+
+The Arduino code says this.
