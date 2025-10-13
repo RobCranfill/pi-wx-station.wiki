@@ -1,6 +1,6 @@
 The Arduino code from 
 https://how2electronics.com/interfacing-anemometer-npn-pulse-output-with-arduino/
-implies
+seems to be saying
 
 `meters_per_second = (Count * 8.75) / 100;`
 
@@ -8,7 +8,7 @@ implies
 
 `meters_per_second = Count * 0.0875;`
 
-
+Right? I think that `debounceDelay = 1000` is the sampling time, 1 second. 
 ***
 
 sample.ino
